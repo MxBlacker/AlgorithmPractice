@@ -1,0 +1,12 @@
+#include <iostream>
+#include <algorithm>
+#include <cmath>
+using namespace std;
+
+double calculate_percentage(int degree){
+    
+}
+
+int main(){
+
+}
